@@ -46,7 +46,7 @@ Load `example_workflow.json` in ComfyUI for a ready-to-run image + I2V graph.
 
 ```bash
 cd /path/to/ComfyUI/custom_nodes
-git clone https://github.com/yichengup/tela-comfyui.git tela-comfyui
+git clone https://github.com/yichengup/YC-tela-comfyui.git tela-comfyui
 ```
 
 许可：核心节点来自 [sfumato-ai/tela](https://github.com/sfumato-ai/tela)（BUSL-1.1），自建节点随本仓库。
